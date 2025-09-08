@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display.swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+body {
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Styles for floating label effect on the Sign-In page */
+.input-group {
+    position: relative;
+}
+.input-label {
+    position: absolute;
+    top: 50%;
+    left: 16px;
+    transform: translateY(-50%);
+    color: #5f6368;
+    pointer-events: none;
+    transition: all 0.2s ease-in-out;
+    background-color: white;
+    padding: 0 4px;
+}
+.form-input:focus + .input-label,
+.form-input:not(:placeholder-shown) + .input-label {
+    top: 0;
+    font-size: 12px;
+    color: #1a73e8;
+}
